@@ -59,7 +59,7 @@ Create a file named `mesh_stats_reporter.py` in your plugins folder:
 ```python
 #!/usr/bin/env python3
 # Name: Mesh Stats Reporter
-# Description: Prints vertex count, triangle count, and memory statistics
+# Description: Prints vertex count, triangle count, and piece metrics
 # Author: Your Name
 # Version: 1.0.0
 
@@ -72,15 +72,9 @@ def main():
     # Query mesh statistics
     stats = session.get_mesh_stats()
     
-    print("=" * 40)
-    print("OXYBRUSH MESH STATISTICS")
-    print(f"Vertices:        {stats.vertex_count:,}")
-    print(f"Triangles:       {stats.triangle_count:,}")
-    print(f"Pieces:          {stats.piece_count}")
-    print(f"Subdiv Level:    {stats.subdivision_level}")
-    print(f"Bounding Min:    {stats.bounding_box_min}")
-    print(f"Bounding Max:    {stats.bounding_box_max}")
-    print("=" * 40)
+    # The first line printed appears directly in the OxyBrush status bar:
+    print(f"{stats.piece_count} piece(s) | {stats.triangle_count:,} triangles | {stats.vertex_count:,} vertices")
+    print(f"Bounds: min {stats.bounding_box_min} .. max {stats.bounding_box_max}")
 
 if __name__ == "__main__":
     main()
