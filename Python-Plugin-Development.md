@@ -63,6 +63,23 @@ Create a file named `mesh_stats_reporter.py` in your plugins folder:
 # Author: Your Name
 # Version: 1.0.0
 
+import os
+import sys
+from pathlib import Path
+
+# Auto-locate provisioned OxyBrush SDK if running standalone
+if "oxybrush" not in sys.modules:
+    for candidate in [
+        Path(os.environ.get("LOCALAPPDATA", "")) / "OxyBrush" / "python",
+        Path(os.environ.get("APPDATA", "")) / "OxyBrush" / "python",
+        Path.home() / "AppData" / "Local" / "OxyBrush" / "python",
+        Path.home() / ".local" / "share" / "oxybrush" / "python",
+        Path.home() / "Library" / "Application Support" / "oxybrush" / "python",
+    ]:
+        if (candidate / "oxybrush" / "__init__.py").is_file() and str(candidate) not in sys.path:
+            sys.path.insert(0, str(candidate))
+            break
+
 import oxybrush
 
 def main():
