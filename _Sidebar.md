@@ -15,6 +15,9 @@
 * [Vertex Color & Materials](Vertex-Color-&-Materials)
 
 **Scripting & Extensibility**
+* [In-App Plugins (WebAssembly)](In-App-Plugins)
+  * [Plugin API Reference](Plugin-API-Reference)
+  * [Plugin Manifest Reference](Plugin-Manifest-Reference)
 * [Python Plugin Development](Python-Plugin-Development)
 * [Local AI Agent (MCP)](Local-AI-Agent-(MCP))
 

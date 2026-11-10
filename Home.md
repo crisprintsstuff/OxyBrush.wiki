@@ -17,6 +17,8 @@
 | **[Masking & Face Groups](Masking-&-Face-Groups)** | Brush masking, box/lasso masking, cavity masks, face group generation, and group isolation. |
 | **[Posing & Transform Gizmo](Posing-&-Transform-Gizmo)** | The 3D transform gizmo, auto-orienting pivots, and soft mask deformation for posing characters and props. |
 | **[Vertex Color & Materials](Vertex-Color-&-Materials)** | Direct vertex painting, cavity/peak tinting, PBR shading, and custom matcap loading. |
+| **[In-App Plugins (WebAssembly)](In-App-Plugins)** | Sandboxed plugins that run inside OxyBrush: using them, writing one in Rust or WebAssembly text, and sharing it as an `.oxyaddon`. |
+| **[Plugin API Reference](Plugin-API-Reference)** | Every host function an in-app plugin can call, with layouts, error codes and limits; plus the [manifest reference](Plugin-Manifest-Reference). |
 | **[Python Plugin Development](Python-Plugin-Development)** | Create custom scripts, generators, and workflows using the pure Python `oxybrush` SDK. |
 | **[Local AI Agent (MCP)](Local-AI-Agent-(MCP))** | Connect Claude Desktop, Antigravity, or local LLMs directly to OxyBrush for tandem interactive sculpting. |
 | **[Import, Export & 3D Printing](Import,-Export-&-3D-Printing)** | Exporting glTF, OBJ, STL, and PLY formats, generating LODs, and preparing watertight meshes for 3D printing. |
