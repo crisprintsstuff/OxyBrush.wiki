@@ -1,6 +1,6 @@
 # In-app plugins (WebAssembly)
 
-> **Versions:** this page covers plugin API 3, which comes with **OxyBrush 3.0.7-beta**. Releases before it run API 1 and 2; rows and sections marked *(3)* or "API 3" need 3.0.7-beta or later. This page is mirrored from [`docs/plugins`](https://github.com/crisprintsstuff/OxyBrush/tree/main/docs/plugins) in the repository.
+> **Versions:** this page covers plugin API 3, available since **OxyBrush 3.0.7-beta** ([download the latest release](https://github.com/crisprintsstuff/OxyBrush/releases/latest)). Releases before it run API 1 and 2; rows and sections marked *(3)* or "API 3" need 3.0.7-beta or later. This page is mirrored from [`docs/plugins`](https://github.com/crisprintsstuff/OxyBrush/tree/main/docs/plugins) in the repository.
 
 In-app plugins add commands and panels to OxyBrush. They run **inside the
 app, in a sandbox**: a plugin can only do what its manifest declares, it
