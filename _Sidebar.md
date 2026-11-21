@@ -13,6 +13,7 @@
 * [Masking & Face Groups](Masking-&-Face-Groups)
 * [Posing & Transform Gizmo](Posing-&-Transform-Gizmo)
 * [Vertex Color & Materials](Vertex-Color-&-Materials)
+* [Recipe Box](Recipe-Box)
 
 **Scripting & Extensibility**
 * [In-App Plugins (WebAssembly)](In-App-Plugins)
