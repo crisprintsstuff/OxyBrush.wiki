@@ -201,3 +201,16 @@ Exports the current scene or active piece to disk.
 
 #### `session.call_tool(_tool_name: str, **kwargs) -> dict`
 Low-level escape hatch to invoke any registered MCP or IPC tool directly by name with arbitrary keyword arguments.
+
+---
+
+## Geometry edits and desktop render previews
+
+Read a piece with `get_geometry()`, then use its topology version and vertex
+order to call `patch_geometry()`. Reuse an `undo_group` on consecutive sparse
+or dense writes to the same piece to undo them together.
+
+Use `get_viewport_state()` to retrieve the size, camera, and token of a single
+desktop viewport. Read `scene_state()["lighting"]` for the light rig. Pass a
+matching raw RGBA8 image to `set_viewport_image()` to show a temporary preview.
+[Python SDK examples](https://github.com/crisprintsstuff/OxyBrush/tree/main/python#geometry-edits)

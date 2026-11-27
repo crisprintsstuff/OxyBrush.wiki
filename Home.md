@@ -4,6 +4,12 @@
 
 ---
 
+## Release guide
+
+OxyBrush 4.1.3 adds branch posing and connected quad junctions to OxySpheres,
+Contour strips to Retopology, and editable sculpt and paint layers across
+subdivision levels. [4.1.3 release notes](https://github.com/crisprintsstuff/OxyBrush/blob/27fee7feef7dc52791635da140e23554b64ef290/docs/releases/v4.1.3.md)
+
 ## Quick Navigation
 
 | Section | Description |
@@ -11,9 +17,9 @@
 | **[Getting Started](Getting-Started)** | Installation guide (Windows, macOS, Linux), welcome screen tour, and your first sculpt. |
 | **[Navigation & Keymaps](Navigation-&-Keymaps)** | Viewport navigation controls, Blender/Maya MMB orbit mode, pen tablet setup, and customizable keymaps. |
 | **[Camera & Viewport Settings](Camera-&-Viewport-Settings)** | Perspective vs orthographic projection, matcaps, ambient occlusion, cavity shading, and wireframe views. |
-| **[Sculpting & Brushes](Sculpting-&-Brushes)** | Complete guide to all 16 sculpting brushes, brush falloffs, alphas, stroke stabilizers, and symmetry. |
+| **[Sculpting & Brushes](Sculpting-&-Brushes)** | Sculpting brushes, falloffs, alphas, stroke stabilizers, and symmetry. |
 | **[Subdivision Levels](Subdivision-Levels)** | Multiresolution sculpting workflow, stepping up and down levels, and fine detail propagation. |
-| **[Topology & Remeshing](Topology-&-Remeshing)** | OpenVDB-style voxel remeshing, boolean unions, quadric error decimation, and multi-piece management. |
+| **[Topology & Remeshing](Topology-&-Remeshing)** | OxyRemesh, OxySpheres, Contour retopology, voxel remeshing, and decimation. |
 | **[Masking & Face Groups](Masking-&-Face-Groups)** | Brush masking, box/lasso masking, cavity masks, face group generation, and group isolation. |
 | **[Posing & Transform Gizmo](Posing-&-Transform-Gizmo)** | The 3D transform gizmo, auto-orienting pivots, and soft mask deformation for posing characters and props. |
 | **[Vertex Color & Materials](Vertex-Color-&-Materials)** | Direct vertex painting, cavity/peak tinting, PBR shading, and custom matcap loading. |
@@ -42,4 +48,4 @@
 - **GitHub Repository:** [crisprintsstuff/OxyBrush](https://github.com/crisprintsstuff/OxyBrush)
 - **Releases & Binary Downloads:** [GitHub Releases](https://github.com/crisprintsstuff/OxyBrush/releases)
 - **Issue Tracker:** [Bug Reports & Feature Requests](https://github.com/crisprintsstuff/OxyBrush/issues)
-- **Roadmap:** Check the project [Roadmap](https://github.com/crisprintsstuff/OxyBrush/blob/main/docs/roadmap.md) to see upcoming features including path-traced rendering, volumetric fog, and advanced retopology.
+- **Roadmap:** See current features and plans in the [project roadmap](https://github.com/crisprintsstuff/OxyBrush/blob/main/docs/ROADMAP.md).

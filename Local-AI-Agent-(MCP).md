@@ -138,3 +138,13 @@ Here are real-world ways artists use AI agents in OxyBrush:
 
 3. **3D Print Watertightness Check:**
    > *"Check if my current mesh has self-intersections or open boundary edges, and remesh if necessary before exporting an STL for Bambu Studio."*
+
+---
+
+## Geometry and viewport tools
+
+Local clients can patch selected vertices with `patch_geometry`, group
+consecutive writes with `undo_group`, and use event origins to identify their
+own writes. The single desktop viewport can composite a render with
+`set_viewport_image`. The preview clears when the view or scene changes.
+[Current MCP tool reference](https://github.com/crisprintsstuff/OxyBrush/blob/main/docs/mcp.md#tools)

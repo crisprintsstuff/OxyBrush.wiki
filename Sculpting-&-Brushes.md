@@ -96,14 +96,14 @@ Every brush in OxyBrush shares a consistent set of parameters in the **Brush Set
 
 ## Alphas & Texture Stamping
 
-You can load 16-bit or 8-bit grayscale PNG images as brush alphas:
+Open **Alpha** in the brush settings and choose **Load image…**. OxyBrush
+accepts PNG, JPEG, TIFF, WebP, and 8- or 16-bit grayscale or RGB PSD composites.
+The thumbnail turns as you adjust **Rotation**.
 
-1. In the **Brush Settings** panel, expand the **Alpha** section.
-2. Click **Load Alpha** and choose your PNG image.
-3. Select an **Alpha Mode**:
-   - **Stamp:** Dabs the alpha along the stroke trajectory with optional rotation jitter.
-   - **Drag Rectangle:** Click and drag in the viewport to place, scale, and rotate a single alpha instance precisely on the surface.
-   - **Tile / Repeat:** Tiles the pattern continuously across the surface.
+- In **Stroke**, choose **Stamp** and drag on the model to size a single dab.
+- **Tile** wraps a seamless pattern inside each dab. Use **Repeats** to set its density.
+- **Roll** scrolls a tileable strip along the stroke. **Roll distance** sets
+  the repeat length. You can type the value and press Enter to apply it.
 
 ---
 

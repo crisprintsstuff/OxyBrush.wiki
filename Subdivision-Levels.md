@@ -73,7 +73,14 @@ Each Catmull-Clark / Loop subdivision quadruples the number of polygons:
 
 ## Reconstructing Subdivision Levels
 
-If you import an external base mesh that was subdivided in another tool (e.g. ZBrush or Blender) without the original multires levels:
-1. Load the dense mesh.
-2. In the **Multires** panel, click **Reconstruct Lower Levels**.
-3. OxyBrush will algorithmically detect the subdivision grid pattern and recreate Levels 1, 2, and 3 beneath the dense mesh, restoring your ability to step down!
+**Topology > Rebuild lower level** recovers a coarser base from a compatible
+closed Catmull–Clark quad mesh without UVs or explicit creases. Bake editable
+strokes first. Each run adds one level beneath the base and preserves the
+displayed level. Run it again if the recovered base still qualifies.
+
+## Sculpt and paint layers
+
+With **Living strokes** enabled, sculpt and paint layers keep their strength
+and visibility controls when you switch or add subdivision levels. You can
+adjust a layer from a lower level and see the result when you step back up.
+The edits stay available after saving and reopening the project.

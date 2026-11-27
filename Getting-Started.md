@@ -19,14 +19,14 @@ OxyBrush is built on `wgpu` and uses modern graphic APIs for performance:
 
 ## Installation
 
-Download the official binaries for your platform from the [GitHub Releases](https://github.com/crisprintsstuff/OxyBrush/releases) page.
+Choose the installer or portable download for your platform. [GitHub Releases](https://github.com/crisprintsstuff/OxyBrush/releases) · [Installation and release testing guide](https://github.com/crisprintsstuff/OxyBrush/blob/main/docs/TESTING_GUIDE.md)
 
 ### Windows
 - **Installer (`.exe` / `.msi`):** Run the installer wizard to set up start menu shortcuts and file associations.
 - **Portable Zip (`.zip`):** Extract anywhere and run `oxybrush.exe`. No admin privileges required.
 
 ### macOS
-- Download `OxyBrush-vX.Y.Z-macos.dmg`.
+- Download `OxyBrush-X.Y.Z-macos-universal.dmg`.
 - Double-click the DMG and drag **OxyBrush** into your `Applications` folder.
 - *Apple Silicon & Intel:* OxyBrush universal binaries run natively on both M-series and Intel Macs.
 

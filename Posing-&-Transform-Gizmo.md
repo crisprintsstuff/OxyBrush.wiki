@@ -58,3 +58,11 @@ You can pose limbs, fingers, tails, or facial expressions in seconds using mask-
 - **Snap to Mask Border:** In the Gizmo tool options, click **Snap Pivot to Mask Boundary**. OxyBrush computes the centroid and average normal along the mask gradient edge and places the pivot perfectly at the hinge joint.
 - **Snap to Surface Normal:** Click **Snap to Surface** and click anywhere on your mesh to align the gizmo's primary Z-axis directly perpendicular to the surface normal.
 - **Reset to Center:** Instantly centers the gizmo pivot at the active mesh piece's geometric center.
+
+## Save a pose in a layer
+
+Enable **Living strokes** and select a layer under **Sculpt into**. Mask the
+areas you want to hold, then move, rotate, or scale the unmasked area with the
+gizmo. The pose is recorded in the layer. Adjust the layer strength to fade
+between the original and posed shape. The pose remains editable across
+subdivision levels.

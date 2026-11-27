@@ -67,3 +67,27 @@ OxyBrush uses a high-performance Garland-Heckbert Quadric Error Metric (QEM) alg
 | **Voxel Remesh (`Ctrl+R`)** | Early blockout, fusing intersecting primitives, fixing non-manifold geometry | No (generates fresh mesh) | No (flattens to single level) |
 | **Dynamic Topology** | Freeform sketching, rapid concept ideation, sculpting without worrying about poly budget | No (dynamically tessellates) | No |
 | **Quadric Decimation** | Final asset export, game LOD generation, reducing file size for 3D printing | No | No |
+
+---
+
+## OxyRemesh
+
+Choose **Mesh > OxyRemesh** for a mesh with field-aligned quad flow. It
+tests fitted charts with integer-aligned seams. Coverage and topology checks
+gate the new extraction and closed inputs require a closed result.
+[OxyRemesh design and status](https://github.com/crisprintsstuff/OxyBrush/blob/main/docs/rfcs/0044-auto-retopology.md)
+
+## OxySpheres
+
+Choose **Pieces > + Add > OxySpheres…**. Build the armature, then choose
+**Rotate** and drag from a sphere or link to pose its branch. Select the
+**Link** axis to twist along the limb. Branches reflect when **Mirror across X**
+is enabled. **Quad base mesh** builds loops along chains and between connected
+three-way junctions. Use **Voxel skin** for armatures the quad builder cannot handle.
+
+## Retopology Contour
+
+Open **Tools > Retopology** on the source sculpt. In **Contour** mode, drag
+cuts across a closed limb. The first cut makes a ring and subsequent cuts
+connect it with quads. Choose **New strip** to start elsewhere.
+[Contour design and controls](https://github.com/crisprintsstuff/OxyBrush/blob/main/docs/rfcs/0055-retopology-contours.md)

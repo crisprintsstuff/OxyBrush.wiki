@@ -82,3 +82,18 @@ For complex scenes with millions of triangles, OxyBrush includes dedicated perfo
 - **Zero-Copy Index Buffers:** Re-uploads only modified index chunks rather than whole mesh buffers.
 - **Parallel GPU Mesh Rebuild:** Uses Rayon multithreading across CPU cores to pack vertex and normal streams before pushing to VRAM.
 - **Dab Budget Per Frame:** Caps the maximum number of brush dabs calculated per frame during ultra-fast pen sweeps to preserve a solid 60+ FPS without stroke skipping.
+
+## Split view, references, and X-ray
+
+Choose **View > Split view** to place two viewports side by side or stacked.
+Drag the divider to resize the panes. Click a pane to sculpt or orbit there.
+Each pane has its own camera, references, grid, and X-ray.
+
+Open **View > References** to import a PNG or JPEG. Choose a view direction
+and adjust position, width, opacity, rotation, or flips. Placement previews
+as you adjust it. The project embeds the image when you apply it.
+
+Toggle **X-ray** from the viewport toolbar or the View menu. Right-click its
+toolbar button to set opacity or choose whether to fade the active piece,
+inactive pieces, or all visible pieces. You can use X-ray to inspect pieces
+behind the sculpt or see a reference through it.
