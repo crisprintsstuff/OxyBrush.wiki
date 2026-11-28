@@ -50,6 +50,15 @@ Vertex colors can be viewed under multiple shading environments:
 
 ---
 
+## Glass Materials (4.2.0 preview)
+
+Apply **Clear Glass** or **Frosted Glass** to an individual piece and adjust
+its tint, roughness, and refraction in the viewport. The illustrated guide
+shows how **Absorption** changes thicker areas and how **Exit refraction**
+affects panes and curved pieces. [Glass Materials guide](Glass-Materials)
+
+---
+
 ## Exporting Painted Meshes
 
 Vertex colors are natively saved into project files (`.oxy`) and can be exported to standard 3D formats:
