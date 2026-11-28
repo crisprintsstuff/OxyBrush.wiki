@@ -50,7 +50,7 @@ Vertex colors can be viewed under multiple shading environments:
 
 ---
 
-## Glass Materials (4.2.0 preview)
+## Glass Materials
 
 Apply **Clear Glass** or **Frosted Glass** to an individual piece and adjust
 its tint, roughness, and refraction in the viewport. The illustrated guide

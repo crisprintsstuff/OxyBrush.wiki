@@ -13,7 +13,7 @@
 * [Masking & Face Groups](Masking-&-Face-Groups)
 * [Posing & Transform Gizmo](Posing-&-Transform-Gizmo)
 * [Vertex Color & Materials](Vertex-Color-&-Materials)
-  * [Glass Materials (4.2.0 preview)](Glass-Materials)
+  * [Glass Materials](Glass-Materials)
 * [Recipe Box](Recipe-Box)
 
 **Scripting & Extensibility**

@@ -1,6 +1,6 @@
 # Glass Materials
 
-> **4.2.0 preview.** These viewport controls are planned for OxyBrush 4.2.0.
+> Available in OxyBrush 4.2.0 and later. [4.2.0 release notes](https://github.com/crisprintsstuff/OxyBrush/releases/tag/v4.2.0)
 
 1. Select the piece you want to turn into glass.
 2. Open **Materials** from the material tile above the brush shelf. Choose

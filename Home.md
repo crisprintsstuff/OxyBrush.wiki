@@ -6,9 +6,8 @@
 
 ## Release guide
 
-OxyBrush 4.1.3 adds branch posing and connected quad junctions to OxySpheres,
-Contour strips to Retopology, and editable sculpt and paint layers across
-subdivision levels. [4.1.3 release notes](https://github.com/crisprintsstuff/OxyBrush/blob/27fee7feef7dc52791635da140e23554b64ef290/docs/releases/v4.1.3.md)
+OxyBrush 4.2.0 adds OxyMorph (Beta) for sculpting and blending variants,
+plus Clear Glass and Frosted Glass viewport materials. [4.2.0 release notes](https://github.com/crisprintsstuff/OxyBrush/releases/tag/v4.2.0)
 
 ## Quick Navigation
 
@@ -23,7 +22,7 @@ subdivision levels. [4.1.3 release notes](https://github.com/crisprintsstuff/Oxy
 | **[Masking & Face Groups](Masking-&-Face-Groups)** | Brush masking, box/lasso masking, cavity masks, face group generation, and group isolation. |
 | **[Posing & Transform Gizmo](Posing-&-Transform-Gizmo)** | The 3D transform gizmo, auto-orienting pivots, and soft mask deformation for posing characters and props. |
 | **[Vertex Color & Materials](Vertex-Color-&-Materials)** | Direct vertex painting, cavity/peak tinting, PBR shading, and custom matcap loading. |
-| **[Glass Materials](Glass-Materials)** | Clear and frosted glass, tint, absorption, and exit refraction (4.2.0 preview). |
+| **[Glass Materials](Glass-Materials)** | Clear and frosted glass, tint, absorption, and exit refraction. |
 | **[In-App Plugins (WebAssembly)](In-App-Plugins)** | Sandboxed plugins that run inside OxyBrush: using them, writing one in Rust or WebAssembly text, and sharing it as an `.oxyaddon`. |
 | **[Plugin API Reference](Plugin-API-Reference)** | Every host function an in-app plugin can call, with layouts, error codes and limits; plus the [manifest reference](Plugin-Manifest-Reference). |
 | **[Python Plugin Development](Python-Plugin-Development)** | Create custom scripts, generators, and workflows using the pure Python `oxybrush` SDK. |
